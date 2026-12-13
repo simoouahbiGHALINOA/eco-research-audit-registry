@@ -60,13 +60,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🔬 🧪 🔎 📚 🧰 🥒 🦋 Research Audit Registry
+## 🔬 Research Audit Registry
 
-**About:** ECO-SYS Research project focused on audit records, maintained in a dedicated repository.
+**About 🧪:** ECO-SYS Research project focused on audit 🔎 records, maintained in a dedicated repository.
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-research-audit-registry/](https://simoouahbighalinoa.github.io/eco-research-audit-registry/)
+📚 **Website:** [https://simoouahbighalinoa.github.io/eco-research-audit-registry/](https://simoouahbighalinoa.github.io/eco-research-audit-registry/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥒
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦋 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
